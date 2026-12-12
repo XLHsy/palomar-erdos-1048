@@ -1,5 +1,9 @@
-# Erdős Problem 1048
+# Kourovka Notebook 20.49 — solvable group variant
 
-This project contains the Lean 4 formalizations by `znhjsnb` of three variants of Erdős Problem 1048.
+This branch packages the Lean formalization by **znhjsnb** for Palomar verification with the author's approval. The statement concerns finite solvable groups. It makes no claim for the general problem.
 
-The proof files and formalization metadata come from the [upstream project at `262e4e3`](https://github.com/znhjsnb/palomar-proofs/tree/262e4e316b36f0dcebade7056b328524ff655671/erdos_1048). The upstream Apache License 2.0 is included in [LICENSE](LICENSE).
+Source: [znhjsnb/palomar-proofs at 62b2eea](https://github.com/znhjsnb/palomar-proofs/tree/62b2eeac1984d8b767ee9cb8f4094c5ae02513b5/kourovka_20_49). The project files are unchanged. See [formalization.yaml](kourovka_20_49/formalization.yaml) for authorship, references and scope.
+
+Project directory: `kourovka_20_49`. Comparator configuration: [comparator.json](kourovka_20_49/comparator.json).
+
+Licensed under [Apache-2.0](LICENSE).

@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "Erdos1048Bundle",
+  "name": "Kourovka2049Solvable",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }
