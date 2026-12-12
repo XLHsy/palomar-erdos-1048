@@ -1,4 +1,4 @@
-name = "Erdos1048Bundle"
+name = "Erdos868FixedEps"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
 

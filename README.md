@@ -1,5 +1,9 @@
-# Erdős Problem 1048
+# Lean formalizations for Palomar
 
-This project contains the Lean 4 formalizations by `znhjsnb` of three variants of Erdős Problem 1048.
+Formalizations by [znhjsnb](https://github.com/znhjsnb), prepared for verification by XLHsy with author approval.
 
-The proof files and formalization metadata come from the [upstream project at `262e4e3`](https://github.com/znhjsnb/palomar-proofs/tree/262e4e316b36f0dcebade7056b328524ff655671/erdos_1048). The upstream Apache License 2.0 is included in [LICENSE](LICENSE).
+These project directories are unchanged from [the pinned source](https://github.com/znhjsnb/palomar-proofs/tree/62b2eeac1984d8b767ee9cb8f4094c5ae02513b5). See [LICENSE](LICENSE) and the original notices in each file.
+
+- [erdos_1047](erdos_1047/)
+- [erdos_868](erdos_868/)
+- [erdos_808](erdos_808/)

@@ -1,22 +1,40 @@
-name: Palomar preflight
-
+name: Palomar full preflight
 on:
   push:
-    branches:
-      - main
-
+    branches: [palomar-20261212-batch]
 permissions:
   contents: read
-
 jobs:
-  verify:
+  check-erdos-1047:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-      request_id: erdos1048001
+      request_id: aa564ebe3e8a
       mode: full
       execution_profile: palomar-standard-v1
       options: >-
-        {"comparator_config_path":"comparator.json","authorization_relationship":"I have approval from a responsible author or maintainer"}
+        {"project_path":"erdos_1047","comparator_config_path":"erdos_1047/comparator.json","formalization_metadata_path":"erdos_1047/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+  check-erdos-868:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: edc80a0c6309
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_868","comparator_config_path":"erdos_868/comparator.json","formalization_metadata_path":"erdos_868/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+  check-erdos-808:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: 9168076b18ff
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_808","comparator_config_path":"erdos_808/comparator.json","formalization_metadata_path":"erdos_808/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
